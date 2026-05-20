@@ -1,0 +1,51 @@
+{
+  "info": {
+    "_postman_id": "abd4fa30-6e4d-4d9a-8951-bb44f995b727",
+    "name": "clase_5",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "54778174",
+    "_collection_link": "https://go.postman.co/collection/54778174-abd4fa30-6e4d-4d9a-8951-bb44f995b727?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Hola Mundo",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "Hola World Object",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "Request WARN",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "Request INFO",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "Request ERROR",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    }
+  ]
+}
